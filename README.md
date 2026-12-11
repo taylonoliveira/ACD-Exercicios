@@ -9,17 +9,17 @@ Exercícios de programação orientada a objetos e algoritmos de ordenação, or
 
 ## Exercícios
 
-| Pasta | Atividade |
-|---|---|
-| [01-Lampada](01-Lampada/) | Lâmpada, interruptor e bateria |
-| [02-Heranca](02-Heranca/) | Hierarquia de veículos |
-| [03-Supermercado](03-Supermercado/) | Supermercado |
-| [04-Expressoes](04-Expressoes/) | Expressões aritméticas compostas |
-| [06-ShakeSort](06-ShakeSort/) | ShakeSort |
-| [07-HeapSort](07-HeapSort/) | HeapSort iterativo |
-| [08-QuickSort](08-QuickSort/) | QuickSort com mediana de três |
-| [09-BucketSort](09-BucketSort/) | BucketSort para inteiros |
-| [10-OrdenacaoHibrida](10-OrdenacaoHibrida/) | QuickSort híbrido com InsertionSort |
+| Pasta | Atividade | Descrição |
+|---|---|---|
+| [01-Lampada](01-Lampada/) | Lâmpada, interruptor e bateria | Simula um interruptor que liga e desliga lâmpadas, consumindo a carga de uma bateria. Trabalha classes, objetos e associação. |
+| [02-Heranca](02-Heranca/) | Hierarquia de veículos | Modela veículos, caminhões e veículos off-road utilizando herança, construtores e encapsulamento. |
+| [03-Supermercado](03-Supermercado/) | Supermercado | Permite criar pedidos, calcular o valor total, controlar o estoque e registrar a forma de pagamento. |
+| [04-Expressoes](04-Expressoes/) | Expressões aritméticas compostas | Representa e calcula expressões matemáticas compostas por números e operações, utilizando classes abstratas, polimorfismo e recursão. |
+| [06-ShakeSort](06-ShakeSort/) | ShakeSort | Ordena um vetor com varreduras alternadas de ida e volta, levando os maiores elementos ao fim e os menores ao início. |
+| [07-HeapSort](07-HeapSort/) | HeapSort iterativo | Ordena um vetor utilizando um max-heap, com a operação de maximização implementada por um laço em vez de recursão. |
+| [08-QuickSort](08-QuickSort/) | QuickSort com mediana de três | Ordena um vetor escolhendo o pivô pela mediana entre o primeiro, o central e o último elemento do subvetor. |
+| [09-BucketSort](09-BucketSort/) | BucketSort para inteiros | Distribui números inteiros em baldes, ordena cada lista com InsertionSort e reúne os elementos em ordem. |
+| [10-OrdenacaoHibrida](10-OrdenacaoHibrida/) | QuickSort híbrido com InsertionSort | Combina QuickSort para subvetores maiores com InsertionSort para subvetores de até 16 elementos. |
 
 ## Executar um exercício
 
