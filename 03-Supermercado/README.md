@@ -39,4 +39,4 @@ java Teste
 ## Créditos
 
 Enunciado: disciplina de Algoritmos e Classificação de Dados (UNIPAMPA).
-Discente: Taylon Pinto de Oliveira. Implementação inicial desenvolvida com assistência de IA; consulte a declaração a revisar na raiz.
+Discente: Taylon Pinto de Oliveira. Implementação inicial desenvolvida com assistência de IA; consulte a declaração de uso de IA na raiz.

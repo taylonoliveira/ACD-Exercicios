@@ -5,7 +5,7 @@ Engenharia de Computação — Universidade Federal do Pampa, Campus Bagé.
 Disciplina: Algoritmos e Classificação de Dados (BA001710), 2026/2.
 Discente: Taylon Pinto de Oliveira.
 
-Exercícios de programação orientada a objetos e algoritmos de ordenação, organizados individualmente. Implementações iniciais assistidas por IA; ver [declaração a revisar](DECLARACAO_IA.md).
+Exercícios de programação orientada a objetos e algoritmos de ordenação, organizados individualmente. Implementações iniciais assistidas por IA; ver [declaração de uso de IA](DECLARACAO_IA.md).
 
 ## Exercícios
 

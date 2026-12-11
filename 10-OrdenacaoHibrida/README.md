@@ -22,4 +22,4 @@ O Main mostra um exemplo e verifica 31 vetores, usando Arrays.sort somente como 
 ## Créditos
 
 Enunciado: disciplina de Algoritmos e Classificação de Dados (UNIPAMPA).
-Discente: Taylon Pinto de Oliveira. Implementação inicial desenvolvida com assistência de IA; consulte a declaração a revisar na raiz.
+Discente: Taylon Pinto de Oliveira. Implementação inicial desenvolvida com assistência de IA; consulte a declaração de uso de IA na raiz.

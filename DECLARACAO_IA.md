@@ -1,11 +1,13 @@
-# Declaração de uso de IA — revisar antes da entrega
+# Declaração de uso de IA
 
-O plano de ensino exige informar como a IA foi utilizada, quais ajustes foram feitos pelo discente, fontes de verificação e responsabilidade sobre o trabalho.
+**Discente:** Taylon Pinto de Oliveira.
 
-**Registro desta etapa:** ChatGPT foi utilizado para gerar a implementação inicial dos exercícios (nove mantidos na versão atual), comentários, documentação e testes, com base nos enunciados e diagramas enviados. O código foi compilado e os testes foram executados em Linux com JDK 21. Os algoritmos de ordenação foram comparados com `Arrays.sort`.
+**Atividade:** REPOS — Exercícios de Algoritmos e Classificação de Dados (UNIPAMPA, 2026/2).
 
-**Modelo a completar pessoalmente após revisão e execução local:**
+**Uso de inteligência artificial:** ChatGPT foi utilizado para gerar as implementações iniciais dos exercícios (nove mantidos na versão atual), comentários, documentação e testes, com base nos enunciados e diagramas fornecidos pelo professor.
 
-Declaro que na atividade REPOS — exercícios de ACD, ferramentas de IA foram usadas para apoiar a elaboração inicial dos códigos, comentários, documentação e testes. A saída foi ajustada/adaptada em **[descrever os ajustes que realmente fiz]**, sendo verificada em **[indicar as fontes consultadas e os testes que realmente executei]**, de forma que **[confirmar, após estudar e revisar, a responsabilidade e capacidade de explicar e defender o trabalho, conforme o plano de ensino]**.
+**Adaptações e decisões:** o discente orientou a implementação segundo o padrão de ensino do professor, solicitando soluções simples e comentários informais. Também definiu a organização dos exercícios no repositório, a retirada do exercício Sammy's App, a remoção dos scripts de testes gerais e a inclusão de descrições no README. As decisões específicas de implementação constam nos READMEs individuais.
 
-Não entregar a declaração com campos em aberto nem afirmar que realizou verificações que não realizou.
+**Fontes e evidências de verificação:** enunciados e diagramas da disciplina, códigos e testes individuais disponíveis no repositório. Na etapa de desenvolvimento assistido, os exercícios foram compilados e testados em Linux com JDK 21; os ordenadores foram comparados com `Arrays.sort`. Essas verificações não são apresentadas como testes realizados pessoalmente pelo discente.
+
+**Confirmação e responsabilidade:** declaração de uso de IA confirmada pelo discente em 11/12/2026. O discente assume a responsabilidade pela versão entregue, pela conferência do conteúdo e pela preparação para explicar e defender as implementações, conforme o plano de ensino.
