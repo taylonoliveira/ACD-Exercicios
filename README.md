@@ -15,7 +15,6 @@ Exercícios de programação orientada a objetos e algoritmos de ordenação, or
 | [02-Heranca](02-Heranca/) | Hierarquia de veículos |
 | [03-Supermercado](03-Supermercado/) | Supermercado |
 | [04-Expressoes](04-Expressoes/) | Expressões aritméticas compostas |
-| [05-SammysApp](05-SammysApp/) | Sammy’s Seashore Supplies |
 | [06-ShakeSort](06-ShakeSort/) | ShakeSort |
 | [07-HeapSort](07-HeapSort/) | HeapSort iterativo |
 | [08-QuickSort](08-QuickSort/) | QuickSort com mediana de três |
@@ -34,7 +33,7 @@ javac -encoding UTF-8 Main.java
 java Main
 ```
 
-Nos exercícios 03 e 05, o `Main` abre um menu; o `Teste` roda verificações automáticas (`javac -encoding UTF-8 Teste.java` e `java Teste`). Os outros exercícios demonstram e testam diretamente no `Main`.
+No exercício 03, o `Main` abre um menu; o `Teste` roda verificações automáticas (`javac -encoding UTF-8 Teste.java` e `java Teste`). Os outros exercícios demonstram e testam diretamente no `Main`.
 
 ## Testar tudo
 
@@ -55,7 +54,6 @@ Cada pasta é compilada separadamente para evitar conflitos entre as classes `Ma
 ## Observações
 
 - Enunciados e UML do professor são a referência. Os READMEs individuais registram as decisões onde o enunciado não detalha o comportamento.
-- Sammy's App: terminal e histórico em memória; os desafios opcionais de interface gráfica e persistência não foram incluídos.
 - A ordenação híbrida usa limite 16, justificado de forma qualitativa; não se afirma que é o limite ótimo.
 - Os trabalhos TP1, TP2 e TP3 não estão incluídos neste pacote de exercícios.
 - Validação local em Linux com JDK 21; scripts Windows não executados neste ambiente.
