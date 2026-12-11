@@ -35,25 +35,11 @@ java Main
 
 No exercício 03, o `Main` abre um menu; o `Teste` roda verificações automáticas (`javac -encoding UTF-8 Teste.java` e `java Teste`). Os outros exercícios demonstram e testam diretamente no `Main`.
 
-## Testar tudo
-
-Windows / PowerShell:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\testar.ps1
-```
-
-Linux:
-
-```sh
-sh testar.sh
-```
-
-Cada pasta é compilada separadamente para evitar conflitos entre as classes `Main`. Os arquivos compilados são ignorados pelo Git.
+Compile e execute cada exercício dentro de sua própria pasta para evitar conflitos entre as classes `Main`. Os arquivos compilados são ignorados pelo Git.
 
 ## Observações
 
 - Enunciados e UML do professor são a referência. Os READMEs individuais registram as decisões onde o enunciado não detalha o comportamento.
 - A ordenação híbrida usa limite 16, justificado de forma qualitativa; não se afirma que é o limite ótimo.
 - Os trabalhos TP1, TP2 e TP3 não estão incluídos neste pacote de exercícios.
-- Validação local em Linux com JDK 21; scripts Windows não executados neste ambiente.
+- Validação local em Linux com JDK 21.
